@@ -78,3 +78,7 @@ Hinweis: Die Skripte enthalten noch absolute Pfade (`/home/claude/vid…`); vor 
 - YouTube: 2.12 15h penny · 3.12 college/rent_buy · 4.12 wedding/salary · 5.12 car_pay/job_vs_boss · 6.12 05_mattress/06_car · 7.12 07_raise + 15h early_night (per Erinnerung nach Limit-Freigabe).
 - TikTok 12:00: 4.12 penny · 7.12 rent_buy · 9.12 wedding · 11.12 college · 14.12 09 · 16.12 04 · 18.12 10 · 21.12 05 · 23.12 06 · 25.12 07.
 - Nicht auf TikTok eingeplant: salary, car_pay, job_vs_boss, early_night (Limit 10).
+
+## Neu am 02.12.2026 – 1970 vs TODAY (freigegeben)
+- `videos/v5/1970_vs_today.mp4` (31 s, heller Hintergrund, Sound-Effekte ohne Musik), Skript `engine/v5/make_1970.py`. Daten: US Census (Einkommen 1970 $8,730 / 2024 $83,730; neues Haus $23,400 / $420,300).
+- YouTube: ersetzt den Post 3.12. 05:00 (college wird übersprungen und später neu eingeplant).
