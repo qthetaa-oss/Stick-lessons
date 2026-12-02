@@ -58,3 +58,23 @@ Hinweis: Die Skripte enthalten noch absolute Pfade (`/home/claude/vid…`); vor 
 
 ## Bibliothek (27.11.2026)
 - Alle bisher erstellten Videos (finale Versionen) liegen nummeriert in `videos/library/` (01–23), vom Inhaber zum Herunterladen/manuellen Posten (u. a. Instagram) gewünscht.
+
+## Trend-Ladung 27.11.2026 (noch NICHT freigegeben)
+- Neue Vorlage `engine/explainer/` (kx.py = Engine mit Szenen/Elementen, videos.py = 13 Konfigurationen, build.sh <name> <seed>).
+- 13 Text-Videos ohne Stimme (Musik): black_friday, christmas_debt, no_buy, week_52, pay_yourself, rules_2027, first_100k, emergency_fund, bnpl, rule_72, cost_per_use, price_in_hours, systems_goals.
+- Dazu 13 ElevenLabs-Aufnahmen (Stimme Brian, voice_id nPczCjzI2devNBz1zQrb) im Flow NxsLXvL69JPvQlWQD6Ay; Inhaber lädt MP3s herunter → Video per `Video(scenes, timings=...)` an Stimme anpassen (Pausen per silencedetect).
+- first_million mit Stimme: `/home/claude/vid9/first_million_voice.mp4` (53 s).
+- Luxus-Edits (`engine/edits/lux.py`, `build_lux.sh <edit> [song|silent]`, Tempo in `lux_cfg.json`): time_edit (28 s) + silence_edit (26,7 s), Uhren/Trading/Autos/Geld, Schnitte auf 90 BPM für Wu-Tang „C.R.E.A.M.“; ohne Ton exportiert, Inhaber legt Song in TikTok selbst drunter (nur TikTok, wegen Musikrechten).
+- Stimme fertig: black_friday + christmas_debt (`engine/explainer/out_vo/`, Zeiten in `timings.json`).
+- Beat-genaue Edits (27.11.): Songs in /home/claude/songs (Beat-Erkennung `beats.py`, Raster `grid.py`), `build_song.sh <edit> <song> <drop> <subdiv> <name>`. time_edit + Memory Reboot (Inhaber-Favorit), every_arc + Metamorphosis (Winter Arc → „Every arc, no off-season“), long_game + Hans Zimmer „Time“. Neue Szenen in `engine/edits/lux_more.py`. Songs urheberrechtlich geschützt → nur TikTok, Song idealerweise über TikTok-Bibliothek.
+- Farb-Edits (28.11.): dezente Farbgebung per `GRADE` in lux_more.py (Duotone je Edit). ghost_mode + Nemzzz „I've Been Ghosting You“ (ab 0:07), vice_city + GTA-VI „Flower In A Hurricane“ (ab 0:47), money_rain + VTORNIK „Money Rain (Phonk Remix)“ (ab 0:18), underdog + Eminem „Sing for the Moment“ (ab 4:28).
+- 3D-Stil (28.11.): eigener numpy-SDF-Raymarcher `engine/sdf3d/` (sdf3d.py, sets.py, room.py), Video `habits3d.py` (Habits-Video, 7 Kapitel), Hintergründe gecacht in `cache/`, Render resumierbar über `run_chunks.sh i k` → `chunks/`. Stimme „Warm, Grounded Storyteller“ (voice_id MFZUKuGQUsGJPQjTS4wC), Ton-Zusammenbau `build_audio_h3d.py <mp3>`.
+- Story „The Kid in the Back Row“ (16:9, Stimme Brian, Lofi aus `engine/music2.py`): `engine/edits/story5.py`, final `out/story_back_row_v2.mp4`, Thumbnails A/B.
+- ElevenLabs jetzt Starter-Plan (kommerzielle Lizenz, keine Quellenangabe mehr nötig).
+
+## Neu am 02.12.2026 – Vergleichs-Shorts v4 (freigegeben, eingeplant)
+- 8 Videos in `videos/v4/` (Konfig `engine/money/videos4.py`): penny, college, rent_buy, wedding, salary, car_pay, job_vs_boss, early_night.
+- Neuer Rhythmus (Inhaber): YouTube 2×/Tag 05:00 + 15:00, TikTok 3×/Woche 12:00 (Mo/Mi/Fr) über Buffer.
+- YouTube: 2.12 15h penny · 3.12 college/rent_buy · 4.12 wedding/salary · 5.12 car_pay/job_vs_boss · 6.12 05_mattress/06_car · 7.12 07_raise + 15h early_night (per Erinnerung nach Limit-Freigabe).
+- TikTok 12:00: 4.12 penny · 7.12 rent_buy · 9.12 wedding · 11.12 college · 14.12 09 · 16.12 04 · 18.12 10 · 21.12 05 · 23.12 06 · 25.12 07.
+- Nicht auf TikTok eingeplant: salary, car_pay, job_vs_boss, early_night (Limit 10).
