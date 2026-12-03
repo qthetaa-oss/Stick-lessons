@@ -9,3 +9,4 @@
 - Job vs Selbstständig vs Nebenjob, Early Bird vs Night Owl, Leasing vs Kredit vs Bar, $100K-Gehalt/Sparquote
 - 1970 vs today (Einkommen/Hauspreise damals vs. heute)
 - Two roads (Menge nimmt SAFE, YOU+BRO nehmen RISK) – Edit ohne Ton, nur TikTok
+- Weihnachten auf Kreditkarte ($1.000 bei 22 %, $35/Monat → bis 2030) – Explainer mit Stimme (YouTube 08.12. 15:00)
