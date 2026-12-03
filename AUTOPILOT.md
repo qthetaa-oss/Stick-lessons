@@ -15,31 +15,54 @@ immer voll ausreizen.
 
 ## Ablauf eines Laufs
 1. Repo klonen (add_repo qthetaa-oss/Stick-lessons, push), `get_account`, `list_channels`, `list_posts status=scheduled`.
-2. Pro Kanal freie Plätze = 10 − geplante Posts. Benötigte neue Videos = freie YouTube-Plätze minus
-   noch nicht verwendete fertige Videos (siehe `schedule_log.json` → `unused`).
-3. Neue Themen ausdenken (siehe Regeln), Konfigurationen in `engine/compare/videos_<YYYYMMDD>.py` anlegen
-   (Vorlage: `videos4.py`, gleiche Helfer `row`, `CAP`, `series`, eigene `if __name__` Kopfzeile kopieren).
-4. Rendern: `cd engine/compare && CFG=videos_<datum>.py ./build.sh <name> <seed>` → `out/<name>.mp4` (45 s, mit Musik).
-   Vor dem Rendern 3 Standbilder prüfen (`python3 <cfg> <name> still 5 20 40` → `chk_<name>.png` ansehen; `nums` zeigt Endwerte).
-5. Fertige Videos nach `videos/auto/<YYYYMMDD>_<name>.mp4` kopieren, commit + push auf `main`
-   (Commit-Zeilen: Co-Authored-By: Claude …). URL: `https://raw.githubusercontent.com/qthetaa-oss/Stick-lessons/main/videos/auto/<datei>`.
-6. In Buffer einplanen (`create_post`, mode `customScheduled`, schedulingType `automatic`):
-   - YouTube: type `short`, categoryId `27`, madeForKids false, Titel ≤ 70 Zeichen mit `#shorts`,
-     Beschreibung mit den Zahlen, Kommentar-Frage, Disclaimer („Not financial advice.“ bei Geld), Hashtags inkl. `#shorts`.
+2. Pro Kanal freie Plätze = 10 − geplante Posts. Zuerst fertige Videos aus `schedule_log.json → unused` verwenden
+   (nach Hook-Prüfung, s. u.), dann so viele neue Videos bauen, wie noch YouTube-Slots frei sind.
+3. Neue Videos bauen – **Format frei wählen, Hauptsache in der Nische** (Geld, Karriere, Disziplin, Gewohnheiten,
+   Selbstverbesserung, Strichmännchen-Stil, dunkler Hintergrund, Grün/Rot). Verfügbare Engines:
+   - `engine/compare/` – Vergleiche über die Zeit (Figuren + Geldstapel). `CFG=<cfg> ./build.sh <name> <seed>` → `out/<name>.mp4`.
+     Erste Key-Zeit (15, 24) oder eigene `events`, sonst springt das Intro.
+   - `engine/explainer/` – Kinetic-Explainer aus Szenen (`kx.py`, Konfig in `videos.py`, `./build.sh <name> <seed>` → `out/`).
+   - Weitere Vorlagen in `engine/` (bamboo, charts, typo, story, climb, tiktok) – Pfade ggf. anpassen.
+   - Eigene neue Formate sind erlaubt, wenn sie zum Kanal passen. Länge 20–45 s.
+   Abwechseln: nicht mehr als 2 Videos desselben Formats hintereinander.
+4. **Hook (Pflicht):** Die ersten 1–3 Sekunden entscheiden. Ab Bild 1 (kein Fade-in, kein leerer Bildschirm) eine große,
+   sofort lesbare Aussage/Zahl/Frage, die Neugier oder Widerspruch auslöst – z. B. „$1M or a penny?“, „Your rent is
+   making someone rich.“, „This habit costs you $200,000.“. Kein „In this video…“, kein langsamer Aufbau.
+5. **Selbstprüfung (Pflicht, vor dem Hochladen):** Frames bei 0.3 s, 1.5 s, 3 s, Mitte und Ende als Bild exportieren
+   (ffmpeg) und ansehen. Bewerten von 1–10:
+   - Hook: Versteht man in < 2 s, worum es geht, und will man weiterschauen?
+   - Lesbarkeit: Text groß genug am Handy, nichts abgeschnitten, keine Überlappungen, im sicheren Bereich
+     (oben 250 px / unten 350 px frei von wichtigen Texten wegen UI).
+   - Zahlen korrekt (mit Python nachgerechnet), Ende mit Kommentar-Frage, Disclaimer bei Geld.
+   - Ton: Musik vorhanden, nicht übersteuert.
+   Unter 7 Punkten in einem Bereich → verbessern und neu rendern (max. 2 Versuche), sonst Video verwerfen.
+   Für Pool-Videos ebenso: schwacher Hook → erste Szene in `engine/explainer/videos.py` verbessern und neu rendern.
+6. Fertige Videos nach `videos/auto/<YYYYMMDD>_<name>.mp4` kopieren, commit + push auf `main`.
+   URL: `https://raw.githubusercontent.com/qthetaa-oss/Stick-lessons/main/videos/auto/<datei>`.
+7. In Buffer einplanen (`create_post`, mode `customScheduled`, schedulingType `automatic`):
+   - YouTube: type `short`, categoryId `27`, madeForKids false, Titel ≤ 70 Zeichen mit `#shorts` (Titel = Hook),
+     Beschreibung mit Kernaussage, Kommentar-Frage, Disclaimer („Not financial advice.“ bei Geld), Hashtags inkl. `#shorts`.
    - TikTok/Instagram: kurze Caption, Frage, Disclaimer, Hashtags inkl. `#fyp`.
-7. `schedule_log.json` + `TOPICS.md` aktualisieren, commit + push.
-8. Dem Inhaber eine kurze Zusammenfassung schicken (SendUserMessage + Videos per SendUserFile, damit er sie auch
-   selbst posten kann): neue Themen, Termine je Plattform, Probleme.
+8. `schedule_log.json` + `TOPICS.md` aktualisieren, commit + push.
+9. Dem Inhaber eine kurze Zusammenfassung schicken (SendUserMessage + neue Videos per SendUserFile):
+   Themen, Selbstbewertung je Video, Termine je Plattform, Probleme.
+
+## Stimme (ElevenLabs, Starter-Plan, kommerziell nutzbar)
+- Stimme nur vereinzelt, wenn sie das Video klar besser macht (Story, Erklärung, starke Ansprache) – max. ca. 1–2 pro Woche.
+- Stimmen: Brian `nPczCjzI2devNBz1zQrb` (Erklärer), „Warm, Grounded Storyteller“ `MFZUKuGQUsGJPQjTS4wC` (Story).
+  Nur voice_ids aus `creative_list_voices` verwenden.
+- Einschränkung: Die MP3 lässt sich aus dieser Umgebung NICHT herunterladen (Proxy blockt elevenlabsusercontent.com).
+  Darum: Sprechertext schreiben, Aufnahme in ElevenLabs erzeugen (ein Durchgang, generations_count 1), das Video
+  vorerst mit Musik fertig einplanen und im Bericht schreiben: „Für <Video> liegt eine Stimme in ElevenLabs bereit –
+  MP3 schicken, dann baue ich die Stimm-Version.“ Ein Lauf darf nie auf eine Stimme warten.
 
 ## Inhaltsregeln
-- Format: Vergleich von 2–3 Figuren über die Zeit („X vs Y vs Z“) – laut Statistik das stärkste Format.
 - Gern kontrovers/diskussionswürdig (Leute sollen kommentieren), aber fair und nicht beleidigend; keine Politik,
-  keine Religion, keine echten Personen/Marken, keine Gesundheits- oder Glücksspiel-Empfehlungen.
-- Mischung: nicht nur Investieren – auch Karriere, Lebensstil, Gewohnheiten, Zeit, Wohnen, Familie, Konsum.
+  keine Religion, keine Zitate oder Bilder echter Personen, keine Marken-Logos, keine Gesundheits- oder Glücksspiel-Empfehlungen.
+- Mischung: Investieren, Karriere, Lebensstil, Gewohnheiten, Zeit, Wohnen, Familie, Konsum, Disziplin.
+- Saisonal passend (Dezember: Weihnachten/Schulden/Vorsätze 2027).
 - Jedes Thema nur einmal: vorher `TOPICS.md` prüfen.
-- Alle Zahlen mit Python nachrechnen; Captions im Video und im Post müssen exakt zu den Endwerten passen.
-- Ende jedes Videos: Frage an die Zuschauer (grün). Disclaimer-Zeilen im Video setzen.
-- Erste Key-Zeit muss (15, 24) sein, sonst springt das Intro (Standard-Events animieren bis Sek. 15), oder eigene `events`.
+- Keine urheberrechtlich geschützte Musik – nur `engine/music.py` / `engine/music2.py`.
 
 ## Wenn etwas schiefgeht
 - Buffer-Fehler/Limit: nicht wiederholt neu anlegen; Stand prüfen und dem Inhaber melden.

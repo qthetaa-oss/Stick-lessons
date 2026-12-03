@@ -1,5 +1,5 @@
 {
-  "note": "Welche Videos auf welcher Plattform eingeplant sind. unused = fertige Videos, noch nirgends eingeplant.",
+  "note": "Welche Videos auf welcher Plattform eingeplant sind. unused = fertige Videos, noch nirgends eingeplant. pool/* = fertige Explainer-Videos (engine/explainer, Konfig videos.py) \u2013 vor Verwendung Hook pr\u00fcfen und ggf. mit st\u00e4rkerer erster Szene neu rendern; christmas_debt nur bis ca. 20.12. sinnvoll, rules_2027/systems_goals ideal Ende Dez/Anfang Jan.",
   "youtube": [
     "v5/1970_vs_today",
     "v4/penny",
@@ -34,5 +34,18 @@
     "v4/job_vs_boss",
     "v4/early_night"
   ],
-  "unused": []
+  "unused": [
+    "pool/christmas_debt_voice",
+    "pool/no_buy",
+    "pool/week_52",
+    "pool/rules_2027",
+    "pool/systems_goals",
+    "pool/emergency_fund",
+    "pool/bnpl",
+    "pool/pay_yourself",
+    "pool/first_100k",
+    "pool/rule_72",
+    "pool/cost_per_use",
+    "pool/price_in_hours"
+  ]
 }
