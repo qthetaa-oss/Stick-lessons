@@ -8,3 +8,4 @@
 - College vs Trade vs Work, $1M vs Penny, Mieten vs Kaufen, Hochzeit $30K/$15K/$5K
 - Job vs Selbstständig vs Nebenjob, Early Bird vs Night Owl, Leasing vs Kredit vs Bar, $100K-Gehalt/Sparquote
 - 1970 vs today (Einkommen/Hauspreise damals vs. heute)
+- Two roads (Menge nimmt SAFE, YOU+BRO nehmen RISK) – Edit ohne Ton, nur TikTok
