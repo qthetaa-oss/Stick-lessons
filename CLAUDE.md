@@ -81,7 +81,8 @@ Hinweis: Die Skripte enthalten noch absolute Pfade (`/home/claude/vid…`); vor 
 
 ## Neu am 02.12.2026 – 1970 vs TODAY (freigegeben)
 - `videos/v5/1970_vs_today.mp4` (31 s, heller Hintergrund, Sound-Effekte ohne Musik), Skript `engine/v5/make_1970.py`. Daten: US Census (Einkommen 1970 $8,730 / 2024 $83,730; neues Haus $23,400 / $420,300).
-- YouTube: ersetzt den Post 3.12. 05:00 (college wird übersprungen und später neu eingeplant).
+- YouTube: ersetzt den Post 3.12. 05:00 (college übersprungen). Am 3.12. gesendet: https://www.youtube.com/shorts/xWxvOkXVT_U
+- college neu eingeplant: YouTube 8.12. 05:00.
 
 ## Autopilot (ab 03.12.2026)
 - Inhaber hat vollen Autopilot freigegeben (Format frei in der Nische, starker Hook 1–3 s, Selbstprüfung, Stimme vereinzelt): siehe `AUTOPILOT.md` (Ablauf, Rhythmus, Regeln). Engine: `engine/compare/` (`CFG=<cfg> ./build.sh <name> <seed>`).
