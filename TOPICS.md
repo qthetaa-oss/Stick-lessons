@@ -10,3 +10,6 @@
 - 1970 vs today (Einkommen/Hauspreise damals vs. heute)
 - Two roads (Menge nimmt SAFE, YOU+BRO nehmen RISK) – Edit ohne Ton, nur TikTok
 - Weihnachten auf Kreditkarte ($1.000 bei 22 %, $35/Monat → bis 2030) – Explainer mit Stimme (YouTube 08.12. 15:00)
+- 07.12.: Gleicher $10K-Bonus (alles ausgeben / halb / alles investieren, 30 J.) · 1 Stunde/Tag 10 Jahre (Lesen / Training / Scrollen) · Gleiches 2027-Ziel $10K sparen (aufgeben / Rest sparen / automatisieren)
+- 07.12. Pool verwendet: No-Buy-Challenge, 52-Wochen-Challenge, Notgroschen, Buy now pay later, Pay yourself first
+- TikTok-Edits (engine/flash, ohne Ton, 150 BPM): Scrolling vs Building, Excuses vs Results, „They laughed. He kept going.“

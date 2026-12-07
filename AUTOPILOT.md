@@ -25,6 +25,8 @@ immer voll ausreizen.
      Erste Key-Zeit (15, 24) oder eigene `events`, sonst springt das Intro.
    - `engine/explainer/` – Kinetic-Explainer aus Szenen (`kx.py`, Konfig in `videos.py`, `./build.sh <name> <seed>` → `out/`).
    - Weitere Vorlagen in `engine/` (bamboo, charts, typo, story, climb, tiktok) – Pfade ggf. anpassen.
+   - `engine/flash/` – TikTok-Edits ohne Ton, 150-BPM-Raster, Drop auf Beat 32 (12,8 s): `python3 flash.py <edit> video out.mp4`
+     (Edits als Shot-Listen in `EDITS`; Szenen: text, split, counter, duo; Posen: phone, desk, sleep, run, lift, read, cheer, sad, laugh, walk).
    - Eigene neue Formate sind erlaubt, wenn sie zum Kanal passen. Länge 20–45 s.
    Abwechseln: nicht mehr als 2 Videos desselben Formats hintereinander.
 4. **Hook (Pflicht):** Die ersten 1–3 Sekunden entscheiden. Ab Bild 1 (kein Fade-in, kein leerer Bildschirm) eine große,
