@@ -86,4 +86,4 @@ Hinweis: Die Skripte enthalten noch absolute Pfade (`/home/claude/vid…`); vor 
 
 ## Autopilot (ab 03.12.2026)
 - Inhaber hat vollen Autopilot freigegeben (Format frei in der Nische, starker Hook 1–3 s, Selbstprüfung, Stimme vereinzelt): siehe `AUTOPILOT.md` (Ablauf, Rhythmus, Regeln). Engine: `engine/compare/` (`CFG=<cfg> ./build.sh <name> <seed>`).
-- YouTube 05:00+15:00 täglich, TikTok/Instagram 12:00 täglich + 18:00 Mo/Mi/Fr. Instagram noch nicht in Buffer verbunden.
+- YouTube 05:00+15:00 täglich über Buffer. TikTok ab 07.12. NICHT mehr über Buffer (0 Aufrufe) – Inhaber lädt händisch hoch; geplante Buffer-TikToks gelöscht. Instagram noch nicht verbunden.

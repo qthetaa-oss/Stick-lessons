@@ -6,7 +6,9 @@ immer voll ausreizen.
 
 ## Rhythmus (Europe/Berlin)
 - **YouTube** (`6b06cd178541f09ecb9be6b7`): täglich 05:00 + 15:00 (14/Woche). Queue bei jedem Lauf auf 10 auffüllen.
-- **TikTok** (`6b06cc588541f09ecb9be19b`): täglich 12:00 + zusätzlich 18:00 Mo/Mi/Fr (10/Woche).
+- **TikTok: NICHT mehr über Buffer** (Auswertung 07.12.: alle 7 Buffer-TikToks 0–2 Aufrufe, Handy-Uploads 130–560).
+  Stattdessen pro Lauf 2–3 TikTok-taugliche Videos (Edits ohne Ton für Hardstyle/Trend-Song, z. B. Format `engine/road/`)
+  bauen und dem Inhaber zum händischen Hochladen schicken, mit Caption und Hinweis, wo der Drop sitzen soll.
 - **Instagram**: gleicher Rhythmus wie TikTok, sobald ein Instagram-Kanal in `list_channels` auftaucht
   (metadata `instagram: {type: "reel", shouldShareToFeed: true}`).
 - Slots immer lückenlos nach dem letzten bereits geplanten Post des Kanals fortsetzen; nie vor `currentTime`.
@@ -55,6 +57,16 @@ immer voll ausreizen.
   Darum: Sprechertext schreiben, Aufnahme in ElevenLabs erzeugen (ein Durchgang, generations_count 1), das Video
   vorerst mit Musik fertig einplanen und im Bericht schreiben: „Für <Video> liegt eine Stimme in ElevenLabs bereit –
   MP3 schicken, dann baue ich die Stimm-Version.“ Ein Lauf darf nie auf eine Stimme warten.
+
+## Was funktioniert (Auswertung 07.12.2026)
+- YouTube Shorts mit Vergleich „3 Personen/Typen, gleiche Ausgangslage, Jahre später“ = 900–1.600 Aufrufe
+  (Gambler/Trader/Investor 1.572, $100 bei 3 Personen 1.335, Kaffee 1.256, Job vs Boss 1.143).
+- Schwächer: viele Zahlen/Annahmen im Bild (Rent vs Buy 253, Lease/Loan/Cash 510) → eine klare Kernzahl pro Figur.
+- Lange YouTube-Videos derzeit 3–5 Aufrufe → nur Shorts.
+- Ideen-Vorrat: Crypto-Bro vs Daytrader vs ETF-Sparer · Steuererstattung/Bonus ausgeben vs halb vs investieren ·
+  Energy-Drinks / Lieferdienst / Zigaretten pro Jahr · „They laughed. He kept going.“-Serie (Fitness, Business, Lernen) ·
+  Boomer vs Millennial vs Gen Z (Haus, Einstiegsgehalt) · 1 h Lesen vs 1 h Scrollen vs 1 h Sport über 10 Jahre ·
+  TikTok-Edits: Scrolling vs Building, Excuses vs Results.
 
 ## Inhaltsregeln
 - Gern kontrovers/diskussionswürdig (Leute sollen kommentieren), aber fair und nicht beleidigend; keine Politik,
