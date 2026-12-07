@@ -9,7 +9,7 @@ immer voll ausreizen.
 - **TikTok: NICHT mehr über Buffer** (Auswertung 07.12.: alle 7 Buffer-TikToks 0–2 Aufrufe, Handy-Uploads 130–560).
   Stattdessen pro Lauf 2–3 TikTok-taugliche Videos (Edits ohne Ton für Hardstyle/Trend-Song, z. B. Format `engine/road/`)
   bauen und dem Inhaber zum händischen Hochladen schicken, mit Caption und Hinweis, wo der Drop sitzen soll.
-- **Instagram**: gleicher Rhythmus wie TikTok, sobald ein Instagram-Kanal in `list_channels` auftaucht
+- **Instagram**: täglich 12:00 + 18:00 Mo/Mi/Fr (10/Woche), sobald ein Instagram-Kanal in `list_channels` auftaucht
   (metadata `instagram: {type: "reel", shouldShareToFeed: true}`).
 - Slots immer lückenlos nach dem letzten bereits geplanten Post des Kanals fortsetzen; nie vor `currentTime`.
 - Neue Videos gehen zuerst auf YouTube. TikTok/Instagram bekommen die Videos, die auf YouTube schon gelaufen
