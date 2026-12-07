@@ -51,7 +51,7 @@ V["christmas_debt"] = [
 ]
 
 V["no_buy"] = [
-    dict(sub="The no-buy challenge is everywhere. Here's what it does to your money.", els=[P("TRENDING", filled=True, col=G), HD(("THE NO-BUY", Wt), ("CHALLENGE", G), y=700, size=110)]),
+    dict(sub="Stop buying stuff for 30 days. Here's what the no-buy challenge does to your money.", els=[P("NO-BUY CHALLENGE", filled=True, col=G), HD(("STOP BUYING", Wt), ("FOR 30 DAYS.", Wt), y=620, size=110), TX("= $1,800 a year?", y=1020, size=90, col=G, at=0.5)]),
     dict(sub="For 30 days you only buy what you need. Rent, groceries, bills. Nothing else.", els=[P("30 DAYS"), HD(("RENT", Wt), ("GROCERIES", Wt), ("BILLS", Wt), y=620, size=80, stagger=0.4), TX("Nothing else.", y=1180, size=60, col=G, at=1.6)]),
     dict(sub="No takeout. No impulse buys. No \"I deserve this.\"", els=[P("TAKEOUT", y=640, strike_at=0.3, col=R), P("IMPULSE BUYS", y=780, strike_at=0.9, at=0.5, col=R), P("\"I DESERVE THIS\"", y=920, strike_at=1.5, at=1.0, col=R)]),
     dict(sub="If that saves just $15 a day, that's $450 in one month.", els=[P("$15 A DAY × 30"), C(0, 450, col=G, at=0.2)]),
@@ -62,7 +62,7 @@ V["no_buy"] = [
 ]
 
 V["week_52"] = [
-    dict(sub="A savings challenge almost anyone can do.", els=[HD(("THE 52-WEEK", Wt), ("CHALLENGE", G), y=700, size=110)]),
+    dict(sub="Save $1 this week. End the year with $1,378. The 52-week challenge.", els=[P("52-WEEK CHALLENGE", filled=True, col=G), HD(("SAVE $1.", Wt), ("END WITH $1,378.", G), y=660, size=110)]),
     dict(sub="Week 1: save $1. Week 2: $2. Week 3: $3.", els=[HD(("WEEK 1 → $1", Wt), ("WEEK 2 → $2", Wt), ("WEEK 3 → $3", Wt), y=640, size=80, stagger=0.7)]),
     dict(sub="Every week, one dollar more. At first you won't even notice.", els=[("dots", dict(n=52, nfill=10, cols=8, y0=560, r=26, gapx=100))]),
     dict(sub="By week 52, you put away $52.", els=[P("WEEK 52"), B("$52", "THIS WEEK", col=G)]),
