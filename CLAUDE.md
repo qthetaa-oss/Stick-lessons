@@ -89,5 +89,5 @@ Hinweis: Die Skripte enthalten noch absolute Pfade (`/home/claude/vid…`); vor 
 - YouTube ab 08.12. 3× täglich für US-Markt: 18:00, 22:00, 01:00 Berlin (max. 3/Tag erlaubt), Autopilot-Läufe Mo/Do/Sa 19:36. TikTok ab 07.12. NICHT mehr über Buffer (0 Aufrufe) – Inhaber lädt händisch hoch; geplante Buffer-TikToks gelöscht. Instagram noch nicht verbunden.
 
 ## Autopilot 07.12.2026
-- 8 YouTube-Shorts eingeplant (09.–12.12., 05:00/15:00), nächster freier Slot 13.12. 05:00. Neue Konfig `engine/compare/videos5.py` (bonus, one_hour, resolution).
+- 8 YouTube-Shorts eingeplant; am 08.12. auf US-Slots umgestellt (8.12. 18:00 bis 11.12. 01:00), nächster freier Slot 11.12. 18:00. Neue Konfig `engine/compare/videos5.py` (bonus, one_hour, resolution).
 - Neue TikTok-Edit-Engine `engine/flash/flash.py` (scroll_build, excuses, kept_going), Dateien `videos/auto/tiktok_20261207_*.mp4`.
