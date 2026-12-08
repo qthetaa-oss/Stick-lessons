@@ -53,6 +53,17 @@ immer voll ausreizen.
 9. Dem Inhaber eine kurze Zusammenfassung schicken (SendUserMessage + neue Videos per SendUserFile):
    Themen, Selbstbewertung je Video, Termine je Plattform, Probleme.
 
+## Wöchentliche Kompilation (Samstags-Lauf, ab 12.12.2026)
+- Ziel: Wiedergabezeit für das Partnerprogramm (lange Videos zählen, Shorts nicht) + Kanal-Trailer-Material.
+- Jeden Samstag-Lauf: 10–14 bereits veröffentlichte Shorts wählen (laut `perf_log.json` die stärksten, keine Wiederholung aus
+  früheren Kompilationen – Liste in `engine/compile/used.json` pflegen), thematisch bündeln
+  (z. B. „10 Money Traps…“, „12 Habits…“, „Who Ends Up Richer? 10 Comparisons“).
+- Bauen: Konfig `engine/compile/cNN.json` (Vorlage `c01.json`), `python3 engine/compile/compile.py cNN.json comp_NN_<thema>`
+  → 16:9-Video mit Seitentiteln, Kapitel-Datei, Thumbnail. Seitentitel max. ~12 Zeichen pro Zeile (Wrap 12) prüfen.
+- Hochladen nach `videos/long/`, in Buffer als `regularVideo` (categoryId 27) einplanen, Kapitel in die Beschreibung,
+  Titel ≤ 60 Zeichen mit Zahl + Nutzen. Zählt als einer der 3 YouTube-Posts des Tages (Slot So 18:00 bevorzugt).
+- Thumbnail kann Buffer nicht setzen → im Bericht an den Inhaber als Datei mitschicken („in YouTube Studio hochladen“).
+
 ## Stimme (ElevenLabs, Starter-Plan, kommerziell nutzbar)
 - Stimme nur vereinzelt, wenn sie das Video klar besser macht (Story, Erklärung, starke Ansprache) – max. ca. 1–2 pro Woche.
 - Stimmen: Brian `nPczCjzI2devNBz1zQrb` (Erklärer), „Warm, Grounded Storyteller“ `MFZUKuGQUsGJPQjTS4wC` (Story).
