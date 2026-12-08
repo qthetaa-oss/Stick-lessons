@@ -5,7 +5,9 @@ und plant sie OHNE vorherige Einzelfreigabe in Buffer ein. Ziel: das Buffer-Free
 immer voll ausreizen.
 
 ## Rhythmus (Europe/Berlin)
-- **YouTube** (`6b06cd178541f09ecb9be6b7`): täglich 05:00 + 15:00 (14/Woche). Queue bei jedem Lauf auf 10 auffüllen.
+- **YouTube** (`6b06cd178541f09ecb9be6b7`): **3× täglich für den US-Markt: 18:00, 22:00, 01:00 Europe/Berlin**
+  (= 12:00, 16:00, 19:00 New York / 9:00, 13:00, 16:00 Los Angeles). YouTube erlaubt über Buffer max. 3 Posts pro Tag.
+  Queue bei jedem Lauf auf 10 auffüllen (Läufe Mo, Do, Sa).
 - **TikTok: NICHT mehr über Buffer** (Auswertung 07.12.: alle 7 Buffer-TikToks 0–2 Aufrufe, Handy-Uploads 130–560).
   Stattdessen pro Lauf 2–3 TikTok-taugliche Videos (Edits ohne Ton für Hardstyle/Trend-Song, z. B. Format `engine/road/`)
   bauen und dem Inhaber zum händischen Hochladen schicken, mit Caption und Hinweis, wo der Drop sitzen soll.
