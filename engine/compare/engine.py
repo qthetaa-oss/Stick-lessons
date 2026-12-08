@@ -258,7 +258,7 @@ class Video:
             a = min(1, (t - dt) / 0.6)
             for j, line in enumerate(c["disclaimer"]):
                 tracked(dr, (540, 1700 + 30 * j), line, fnt("m", 19), with_alpha(DIM, a), track=0.08, anchor="c")
-        fa = min(1, (t / 0.4) if c.get("fade_in", True) else 1, (c["dur"] - t) / 0.6)
+        fa = min(1, (t / 0.4) if c.get("fade_in", True) else 1, ((c["dur"] - t) / 0.6) if c.get("fade_out", True) else 1)
         if fa < 1: img = Image.eval(img, lambda v: int(v * fa))
         return img
 

@@ -27,7 +27,7 @@ immer voll ausreizen.
    - Weitere Vorlagen in `engine/` (bamboo, charts, typo, story, climb, tiktok) – Pfade ggf. anpassen.
    - `engine/flash/` – TikTok-Edits ohne Ton, 150-BPM-Raster, Drop auf Beat 32 (12,8 s): `python3 flash.py <edit> video out.mp4`
      (Edits als Shot-Listen in `EDITS`; Szenen: text, split, counter, duo; Posen: phone, desk, sleep, run, lift, read, cheer, sad, laugh, walk).
-   - Eigene neue Formate sind erlaubt, wenn sie zum Kanal passen. Länge 20–45 s.
+   - Eigene neue Formate sind erlaubt, wenn sie zum Kanal passen. Länge 18–30 s (siehe Viral-Optimierung).
    Abwechseln: nicht mehr als 2 Videos desselben Formats hintereinander.
 4. **Hook (Pflicht):** Die ersten 1–3 Sekunden entscheiden. Ab Bild 1 (kein Fade-in, kein leerer Bildschirm) eine große,
    sofort lesbare Aussage/Zahl/Frage, die Neugier oder Widerspruch auslöst – z. B. „$1M or a penny?“, „Your rent is
@@ -59,6 +59,32 @@ immer voll ausreizen.
   Darum: Sprechertext schreiben, Aufnahme in ElevenLabs erzeugen (ein Durchgang, generations_count 1), das Video
   vorerst mit Musik fertig einplanen und im Bericht schreiben: „Für <Video> liegt eine Stimme in ElevenLabs bereit –
   MP3 schicken, dann baue ich die Stimm-Version.“ Ein Lauf darf nie auf eine Stimme warten.
+
+## Viral-Optimierung YouTube Shorts (ab 08.12.2026, Inhaber-Auftrag: „höhere Wahrscheinlichkeit für virale Clips“)
+Der Shorts-Feed testet jedes Video an einer kleinen Gruppe; entscheidend sind **Viewed vs. Swiped Away** (Ziel ≥ 70 %),
+**durchschnittlich angesehener Anteil** (Ziel ≥ 80–100 %) und **Loops/Rewatches**. Daraus folgen feste Regeln:
+1. **Länge 18–30 s** (statt 45 s). Compare-Engine: `DUR=25 CFG=… ./build.sh …` und in der Konfig `dur`, `fade_in=False`,
+   `fade_out=False`, Keys/Events auf die kürzere Dauer stauchen. Nur länger, wenn die Story es wirklich braucht.
+2. **Bild 1 = Hook**: Text + Figuren schon im ersten Frame sichtbar (kein Fade-in, kein leerer Start, kein Logo).
+   Hook-Muster (abwechseln): krasser Kontrast („$5/day = $184,063“) · direkte Ansprache („You're the one on the left.“) ·
+   Rätsel/Wette („Which one ends up richest?“) · Widerspruch („Saving money is making you poor.“) · Zahl + Zeit („Same $10,000. 10 years.“).
+3. **Payoff zurückhalten**: Ergebnis/größte Zahl erst in den letzten 2–4 s zeigen → Leute schauen bis zum Ende.
+4. **Loop bauen**: letzter Frame führt optisch/textlich in den ersten zurück (gleiche Szene/Farbe, Schlusssatz endet im Hook-Satz),
+   kein Abspann, keine „Follow for more“-Karte, kein Ausblenden.
+5. **Ein Gedanke pro Video**, max. 3 Figuren, eine Kernzahl pro Figur, Texte groß (≥ 60 px Hauptzeile), Tempo: alle 1–2 s passiert etwas.
+6. **Kommentar-Köder**: Am Ende eine polarisierende Frage („Team A or Team B?“), in Titel/Beschreibung wiederholen.
+7. **Titel** ≤ 50 Zeichen = Hook bzw. Neugier-Lücke + `#shorts`; Beschreibung 1–2 Sätze + max. 3 Hashtags + Disclaimer.
+8. **Serien statt Einzelstücke**: Gewinner-Formate als Reihe mit gleichem Aufbau weiterführen (z. B. „Gambler vs Trader vs Investor – Part 2“).
+
+### Feedback-Schleife (jeder Lauf, vor dem Bauen)
+- `list_posts` (status sent, channel YouTube, `includeMetrics: true`, letzte 30 Tage) → je Video Aufrufe, Likes, Kommentare
+  in `perf_log.json` eintragen/aktualisieren (Schlüssel = Video-Datei, Felder: title, format, hook, len_s, sent, views, likes, comments,
+  updated). Nur Videos bewerten, die ≥ 48 h online sind.
+- Ranking bilden: **Top 20 %** = „Gewinner“, **untere 30 %** = „Verlierer“.
+- Neue Videos: **ca. 60 % Varianten/Fortsetzungen der Gewinner** (gleiches Format + gleicher Hook-Typ, neues Thema),
+  **ca. 40 % Experimente** (neue Hooks, Formate, Themen). Formate/Hooks der Verlierer vorerst nicht wiederholen.
+- Ein Short mit ≥ 5× Median-Aufrufen = Ausreißer: sofort 2–3 Fortsetzungen/Varianten dazu in die nächsten Slots.
+- Im Bericht an den Inhaber kurz: Top 3 / Flop 3 der letzten Woche und was daraus folgt.
 
 ## Was funktioniert (Auswertung 07.12.2026)
 - YouTube Shorts mit Vergleich „3 Personen/Typen, gleiche Ausgangslage, Jahre später“ = 900–1.600 Aufrufe
