@@ -96,3 +96,8 @@ Hinweis: Die Skripte enthalten noch absolute Pfade (`/home/claude/vid…`); vor 
 - Erste Kompilation `videos/long/comp_01_money_lessons.mp4` (8:40, 16:9, 13 Lektionen), Buffer YouTube regularVideo 11.12. 18:00. Thumbnail `videos/long/comp_01_money_lessons_thumb.jpg` muss der Inhaber in Studio hochladen.
 - Engine `engine/compile/compile.py`; ab 12.12. jeden Samstag eine Kompilation (siehe AUTOPILOT.md).
 - Kanal-Paket in `channel/` (Banner 2560×1440, Avatar, Beschreibung, Keywords, Playlists) – Inhaber lädt hoch.
+
+## PAUSIERT seit 10.12.2026
+- Der Stick-Lessons-YouTube-Kanal ist nicht mehr mit Buffer verbunden. „My organization“ enthält jetzt nur noch zeitlose.zeilen (IG/TikTok/YT), das Limit liegt bei 3 Kanälen.
+- Die geplante Aufgabe „Stick Lessons Autopilot“ (trig_01HKFbDm2d5naGXjAPU89hHL) hat der Inhaber pausieren lassen (deaktiviert, nicht gelöscht). Zum Fortsetzen: Kanal wieder verbinden und Aufgabe aktivieren.
+- Niemals Stick-Lessons-Inhalte auf den zeitlose.zeilen-Kanälen einplanen.
