@@ -13,3 +13,4 @@
 - 07.12.: Gleicher $10K-Bonus (alles ausgeben / halb / alles investieren, 30 J.) · 1 Stunde/Tag 10 Jahre (Lesen / Training / Scrollen) · Gleiches 2027-Ziel $10K sparen (aufgeben / Rest sparen / automatisieren)
 - 07.12. Pool verwendet: No-Buy-Challenge, 52-Wochen-Challenge, Notgroschen, Buy now pay later, Pay yourself first
 - TikTok-Edits (engine/flash, ohne Ton, 150 BPM): Scrolling vs Building, Excuses vs Results, „They laughed. He kept going.“
+- 3 grandkids $10,000 (Gambler/Trader/Investor Teil 2, Oma-Erbe) – 13.12., manuell

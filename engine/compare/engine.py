@@ -253,7 +253,7 @@ class Video:
             fg = figure(p)
             img.alpha_composite(fg, (int(FIG_X - fg.width / 2), int(fy - fg.height + 20)))
         img = img.convert("RGB"); dr = ImageDraw.Draw(img)
-        dt = c["final_t"] + 6.5
+        dt = c.get("disc_t", c["final_t"] + 6.5)
         if t > dt:
             a = min(1, (t - dt) / 0.6)
             for j, line in enumerate(c["disclaimer"]):
