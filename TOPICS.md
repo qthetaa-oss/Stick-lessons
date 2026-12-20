@@ -1,0 +1,16 @@
+# Bereits verwendete Vergleichs-Themen (nicht wiederholen)
+- compound interest / früh vs. spät investieren (01, 25/35/45)
+- $100 bei 3 Personen, Kaffee täglich, Kreditkarte Mindestrate, Matratze vs Sparkonto vs ETF (Inflation)
+- Neues Auto alle 5 Jahre vs. 10 Jahre fahren, Gehaltserhöhung ausgeben vs. investieren
+- Gambler vs Trader vs Investor, 1 % besser/schlechter, Bambus (Durchhalten)
+- Essen gehen, Abos, Handy, Lotto, Rauchen, Kinderkosten (TikTok-Kurzformat)
+- Aufhören vs. weitermachen zu investieren, klein & früh, Gebühren, Einmalanlage vs. Sparplan
+- College vs Trade vs Work, $1M vs Penny, Mieten vs Kaufen, Hochzeit $30K/$15K/$5K
+- Job vs Selbstständig vs Nebenjob, Early Bird vs Night Owl, Leasing vs Kredit vs Bar, $100K-Gehalt/Sparquote
+- 1970 vs today (Einkommen/Hauspreise damals vs. heute)
+- Two roads (Menge nimmt SAFE, YOU+BRO nehmen RISK) – Edit ohne Ton, nur TikTok
+- Weihnachten auf Kreditkarte ($1.000 bei 22 %, $35/Monat → bis 2030) – Explainer mit Stimme (YouTube 08.12. 15:00)
+- 07.12.: Gleicher $10K-Bonus (alles ausgeben / halb / alles investieren, 30 J.) · 1 Stunde/Tag 10 Jahre (Lesen / Training / Scrollen) · Gleiches 2027-Ziel $10K sparen (aufgeben / Rest sparen / automatisieren)
+- 07.12. Pool verwendet: No-Buy-Challenge, 52-Wochen-Challenge, Notgroschen, Buy now pay later, Pay yourself first
+- TikTok-Edits (engine/flash, ohne Ton, 150 BPM): Scrolling vs Building, Excuses vs Results, „They laughed. He kept going.“
+- 3 grandkids $10,000 (Gambler/Trader/Investor Teil 2, Oma-Erbe) – 13.12., manuell
