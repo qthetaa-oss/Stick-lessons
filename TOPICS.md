@@ -14,3 +14,4 @@
 - 07.12. Pool verwendet: No-Buy-Challenge, 52-Wochen-Challenge, Notgroschen, Buy now pay later, Pay yourself first
 - TikTok-Edits (engine/flash, ohne Ton, 150 BPM): Scrolling vs Building, Excuses vs Results, „They laughed. He kept going.“
 - 3 grandkids $10,000 (Gambler/Trader/Investor Teil 2, Oma-Erbe) – 13.12., manuell
+- 21.12.: Gambler vs Trader vs Investor Part 3 – $5,000 mit 18 bis 65 (7 % vs 3 %), Fast-Cut-Version (engine/charts/gti3.py + gti3_fast.py)
